@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roudz Burger</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        h1 {
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #ff9800;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #cccccc;
+        }
+
+        main {
+            width: 100%;
+            max-width: 600px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #ff9800;
+            padding-bottom: 10px;
+            margin-top: 30px;
+            text-transform: uppercase;
+            color: #ff9800;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        .menu-item span:last-child {
+            color: #ff9800;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ROUDZ BURGER</h1>
+        <p>MENU</p>
+    </header>
+
+    <main>
+        
+        <!-- Appetizers -->
+        <section>
+            <h2>Appetizers</h2>
+            <div class="menu-item">
+                <span>Loaded Fries</span>
+                <span>$8.00</span>
+            </div>
+            <div class="menu-item">
+                <span>Mozzarella Sticks</span>
+                <span>$7.00</span>
+            </div>
+        </section>
+
+        <!-- Burgers -->
+        <section>
+            <h2>Burgers</h2>
+            <div class="menu-item">
+                <span>Classic Smash</span>
+                <span>$10.00</span>
+            </div>
+            <div class="menu-item">
+                <span>Double Roudz</span>
+                <span>$14.00</span>
+            </div>
+        </section>
+
+        <!-- Wraps -->
+        <section>
+            <h2>Wraps</h2>
+            <div class="menu-item">
+                <span>Chicken Caesar Wrap</span>
+                <span>$9.00</span>
+            </div>
+        </section>
+
+        <!-- Drinks -->
+        <section>
+            <h2>Drinks</h2>
+            <div class="menu-item">
+                <span>Signature Lemonade</span>
+                <span>$4.00</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 Roudz Burger. All rights reserved.
+    </footer>
+
+</body>
+</html>
